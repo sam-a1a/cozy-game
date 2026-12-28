@@ -1,0 +1,18 @@
+:root { color-scheme: light; font-family: ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #b9d6e4; overscroll-behavior: none; }
+#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+#stick { position: fixed; width: 116px; height: 116px; margin: -58px 0 0 -58px; border-radius: 50%; border: 2px solid #fff8; background: #1d3b3322; opacity: 0; transition: opacity .15s; pointer-events: none; }
+#stick.on { opacity: 1; } #knob { position: absolute; left: 33px; top: 33px; width: 48px; height: 48px; border-radius: 50%; background: #fffc; }
+#ui { position: fixed; left: max(16px, env(safe-area-inset-left)); top: max(16px, env(safe-area-inset-top)); display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+#ui button { font: 600 15px/1 inherit; font-family: inherit; min-height: 44px; padding: 0 18px; border: 0; border-radius: 22px; background: #12332de6; color: #fff3d6; cursor: pointer; }
+#ui button:hover { background: #1b4a41; } #ui button:focus-visible { outline: 3px solid #f0b43c; outline-offset: 2px; }
+#list { display: grid; gap: 6px; } #list[hidden] { display: none; } #list button[aria-current=true] { background: #f0b43c; color: #2c1a08; }
+#help { margin: 4px 0 0; font-size: 13px; color: #fff; text-shadow: 0 1px 3px #0009; transition: opacity .8s; }
+@media (pointer: coarse) { #help { display: none; } }
+#load { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px; background: linear-gradient(#5fb2e8, #dbeaec 70%, #a9c28a); color: #14352f; transition: opacity .7s; text-align: center; }
+#load.gone { opacity: 0; pointer-events: none; } #load h1 { margin: 0; font-size: clamp(26px, 5vw, 46px); text-wrap: balance; } #load p { margin: 0; font-weight: 600; } #bar { width: 240px; height: 8px; border-radius: 4px; background: #fff8; overflow: hidden; } #bar i { display: block; height: 100%; width: 0; background: #d9572e; transition: width .3s; }
+#ui .row { display: flex; gap: 8px; } #ui .row button[aria-expanded=true] { background: #fff3d6; color: #12332d; }
+.home #places, .home #karam, .home #help { display: none; }
+.pic #ui, .pic #load, .pic #stick { display: none; }
+@media (prefers-reduced-motion: reduce) { #load, #help { transition: none; } }
