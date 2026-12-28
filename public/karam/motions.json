@@ -1,0 +1,520 @@
+{
+"Clap": {
+"frames": 147,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Climb a ladder": {
+"frames": 23,
+"loop": true,
+"speed": 0.371,
+"keys": null
+},
+"Climb over the top": {
+"frames": 120,
+"loop": false,
+"speed": 0.195,
+"keys": null
+},
+"Drink tea": {
+"frames": 331,
+"loop": false,
+"speed": 0.001,
+"keys": null
+},
+"Eat the bread": {
+"frames": 329,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Excited": {
+"frames": 197,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Get up from bed": {
+"frames": 248,
+"loop": false,
+"speed": 0.059,
+"keys": null
+},
+"Get up from the floor": {
+"frames": 182,
+"loop": false,
+"speed": 0.012,
+"keys": null
+},
+"Give something": {
+"frames": 119,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Greet with his hat": {
+"frames": 99,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Hold in both arms": {
+"frames": 300,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Hold the ladder": {
+"frames": 353,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Hold up the silver ear": {
+"frames": 353,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Hug": {
+"frames": 169,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Idle": {
+"frames": 298,
+"loop": true,
+"speed": 0.0,
+"keys": {
+"speed": 7.250567502194384e-10,
+"source": "Breathing Idle",
+"loop": true
+}
+},
+"Jump": {
+"frames": 65,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Jump while running": {
+"frames": 27,
+"loop": false,
+"speed": 2.818,
+"keys": null
+},
+"Kneel": {
+"frames": 299,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Kneel down": {
+"frames": 83,
+"loop": false,
+"speed": 0.003,
+"keys": null
+},
+"Laugh": {
+"frames": 293,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Lie down": {
+"frames": 158,
+"loop": false,
+"speed": 0.059,
+"keys": null
+},
+"Listen": {
+"frames": 149,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Look around": {
+"frames": 194,
+"loop": true,
+"speed": 0.039,
+"keys": null
+},
+"Look around calmly": {
+"frames": 209,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Look at his hands": {
+"frames": 353,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Look at his shirt": {
+"frames": 149,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Look over the shoulder": {
+"frames": 113,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Look up": {
+"frames": 353,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Nod yes": {
+"frames": 78,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Open a door": {
+"frames": 123,
+"loop": false,
+"speed": 0.307,
+"keys": null
+},
+"Open a lid": {
+"frames": 268,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Pick up from the ground": {
+"frames": 287,
+"loop": false,
+"speed": 0.002,
+"keys": null
+},
+"Point": {
+"frames": 141,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Press a button": {
+"frames": 97,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Pull leaves away": {
+"frames": 140,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Put down": {
+"frames": 310,
+"loop": false,
+"speed": 0.003,
+"keys": null
+},
+"Put in the backpack": {
+"frames": 129,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Reach out and stop": {
+"frames": 169,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Read a letter": {
+"frames": 353,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Roll": {
+"frames": 35,
+"loop": false,
+"speed": 2.832,
+"keys": null
+},
+"Rub with his hand": {
+"frames": 353,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Run": {
+"frames": 22,
+"loop": true,
+"speed": 1.783,
+"keys": null
+},
+"Run fast": {
+"frames": 16,
+"loop": true,
+"speed": 3.223,
+"keys": null
+},
+"Sad": {
+"frames": 84,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Search his pockets": {
+"frames": 150,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Shake a tree": {
+"frames": 239,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Shake hands": {
+"frames": 131,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Shake the head no": {
+"frames": 54,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Shout": {
+"frames": 129,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Shrug": {
+"frames": 60,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Sigh": {
+"frames": 90,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Sit down": {
+"frames": 67,
+"loop": false,
+"speed": 0.124,
+"keys": null
+},
+"Sit down on the ground": {
+"frames": 105,
+"loop": false,
+"speed": 0.012,
+"keys": null
+},
+"Sit on a chair": {
+"frames": 129,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Sit on the floor": {
+"frames": 326,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Sit with his arms round his knees": {
+"frames": 299,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Sit with his hand on his mouth": {
+"frames": 299,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Sleep": {
+"frames": 528,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Sneak": {
+"frames": 27,
+"loop": true,
+"speed": 1.494,
+"keys": null
+},
+"Stand up": {
+"frames": 68,
+"loop": false,
+"speed": 0.12,
+"keys": null
+},
+"Stand up from kneeling": {
+"frames": 83,
+"loop": false,
+"speed": 0.003,
+"keys": null
+},
+"Surprised": {
+"frames": 120,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Take from a table": {
+"frames": 103,
+"loop": false,
+"speed": 0.009,
+"keys": null
+},
+"Take from above": {
+"frames": 240,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Talk 1": {
+"frames": 113,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Talk 2": {
+"frames": 118,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Talk, sitting": {
+"frames": 1322,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Think": {
+"frames": 127,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Throw": {
+"frames": 146,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Tie his shoes": {
+"frames": 259,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Turn left": {
+"frames": 30,
+"loop": false,
+"speed": 0.079,
+"keys": null
+},
+"Turn right": {
+"frames": 30,
+"loop": false,
+"speed": 0.079,
+"keys": null
+},
+"Turn round": {
+"frames": 49,
+"loop": false,
+"speed": 0.01,
+"keys": null
+},
+"Turn the radio's handle": {
+"frames": 353,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Wake up": {
+"frames": 55,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Walk": {
+"frames": 35,
+"loop": true,
+"speed": 0.891,
+"keys": {
+"speed": 0.8909334188920085,
+"source": "Standard Walk",
+"loop": true
+}
+},
+"Walk backwards": {
+"frames": 36,
+"loop": true,
+"speed": 0.645,
+"keys": null
+},
+"Walk happily": {
+"frames": 33,
+"loop": true,
+"speed": 0.949,
+"keys": null
+},
+"Walk, carrying": {
+"frames": 35,
+"loop": true,
+"speed": 0.891,
+"keys": null
+},
+"Walk, holding his hat": {
+"frames": 35,
+"loop": true,
+"speed": 0.891,
+"keys": null
+},
+"Wave": {
+"frames": 16,
+"loop": true,
+"speed": 0.0,
+"keys": null
+},
+"Whisper a secret": {
+"frames": 327,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Work with his hands": {
+"frames": 193,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Write on the door": {
+"frames": 353,
+"loop": false,
+"speed": 0.0,
+"keys": null
+},
+"Yawn": {
+"frames": 250,
+"loop": false,
+"speed": 0.0,
+"keys": null
+}
+}
